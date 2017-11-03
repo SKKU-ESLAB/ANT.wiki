@@ -7,7 +7,7 @@ Welcome to the ANT(AI-based Networked Things) Framework wiki!
 * [Release Note](https://github.com/SKKU-ESLAB/ANT/wiki/Release-Note)
 
 # Documentations
-* [Getting Started](https://github.com/SKKU-ESLAB/ANT/wiki/)
+* [Getting Started](https://github.com/SKKU-ESLAB/ANT/wiki/Getting-Started)
 * [ANT API](https://github.com/SKKU-ESLAB/ANT/wiki/ANT-API)
 
 # Getting Involved
