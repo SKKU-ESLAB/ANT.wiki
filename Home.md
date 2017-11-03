@@ -12,3 +12,4 @@ Welcome to the ANT(AI-based Networked Things) Framework wiki!
 
 # Getting Involved
 * [Development Process](https://github.com/SKKU-ESLAB/ANT/wiki/Development-Process)
+* [ANT C++ Coding Style](https://github.com/SKKU-ESLAB/ANT/wiki/ANT-CPP-Coding-Guide)
