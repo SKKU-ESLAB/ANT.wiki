@@ -134,9 +134,9 @@ var camObj = new cameraApi.ANTRecording();
 
 ### recordingStart()
 
-> _void_ **recordingStart**(_Integer_ camera_num, _String_ file_path, _Integer_ seconds, _Function_ callback);
+> _void_ **recordingStart**(_Integer_ camera_id, _String_ file_path, _Integer_ seconds, _Function_ callback);
 
-```recordingStart()``` starts recording of the camera specified by ```camera_num```.
+```recordingStart()``` starts recording of the camera specified by ```camera_id```.
 
 It records for the ```seconds``` and stores recorded data in the ```file_path```.
 
@@ -154,23 +154,23 @@ camObj.recordingStart(0, process.env.ANT_DATA_DIR + "test.mp4”, 10, function()
 
 ### recordingStop()
 
-> _void_ **recordingStop**(_Integer_ camera_num);
+> _void_ **recordingStop**(_Integer_ camera_id);
 
-```recordingStop()``` stops all recording of the camera specified by ```camera_num```.
+```recordingStop()``` stops all recording of the camera specified by ```camera_id```.
 
 ### snapshot()
 
-> _void_ **snapshot**(_Integer_ camera_num, _String_ file_path);
+> _void_ **snapshot**(_Integer_ camera_id, _String_ file_path);
 
-```snapshot()``` takes a snapshot of the current camera view specified by ```camera_num```.
+```snapshot()``` takes a snapshot of the current camera view specified by ```camera_id```.
 
 It stores this snapshot in the ```file_path```. 
 
 ### streamingStart()
 
-> _void_ **streamingStart**(_Integer_ camera_num, _String_ ip_addr, _Integer_ port);
+> _void_ **streamingStart**(_Integer_ camera_id, _String_ ip_addr, _Integer_ port);
 
-```streamingStart()``` starts streaming of the camera specified by ```camera_num```.
+```streamingStart()``` starts streaming of the camera specified by ```camera_id```.
 
 It creates a tcp server with the ```ip_addr``` and ```port``` passed as parameters.
 
@@ -184,15 +184,15 @@ camObj.streamingStart(0, “192.168.49.1”, 5000);
 
 ### streamingStop()
 
-> _void_ **streamingStop**(_Integer_ camera_num);
+> _void_ **streamingStop**(_Integer_ camera_id);
 
-```streamingStop()``` stops streaming of the camera specified by ```camera_num```.
+```streamingStop()``` stops streaming of the camera specified by ```camera_id```.
 
 ### sensorOverlayStart()
 
-> _void_ **sensorOverlayStart**(_Integer_ camera_num, _String_ sensor_name);
+> _void_ **sensorOverlayStart**(_Integer_ camera_id, _String_ sensor_name);
 
-```sensorOverlayStart()``` starts the sensor(```sensor_name```) overlay on the camera video specified by ```camera_num```.
+```sensorOverlayStart()``` starts the sensor(```sensor_name```) overlay on the camera video specified by ```camera_id```.
 
 #### Example
 
@@ -204,15 +204,15 @@ camObj.sensorOverlayStart(0, “BUTTON”);
 
 ### sensorOverlayStop()
 
-> _void_ **sensorOverlayStop**(_Integer_ camera_num, _String_ sensor_name);
+> _void_ **sensorOverlayStop**(_Integer_ camera_id, _String_ sensor_name);
 
-```sensorOverlayStop()``` stops the sensor(```sensor_name```) overlay on the camera video specified by ```camera_num```.
+```sensorOverlayStop()``` stops the sensor(```sensor_name```) overlay on the camera video specified by ```camera_id```.
 
 ### delayStreamingStart()
 
-> _void_ **delayStreamingStart**(_Integer_ camera_num, _Integer_ delay_seconds);
+> _void_ **delayStreamingStart**(_Integer_ camera_id, _Integer_ delay_seconds);
 
-```delayStreamingStart()``` starts delayed streaming of the camera specified by ```camera_num``` for event recording.
+```delayStreamingStart()``` starts delayed streaming of the camera specified by ```camera_id``` for event recording.
 
 It is similar to ```streamingStart()```, but does not require ```ip_addr``` and ```port```.
 
@@ -226,17 +226,17 @@ It must be called before using ```eventRecStart()```.
 
 ### delayStreamingStop()
 
-> _void_ **delayStreamingStop**(_Integer_ camera_num);
+> _void_ **delayStreamingStop**(_Integer_ camera_id);
 
-```delayStreamingStop()``` stops delayed streaming of the camera specified by ```camera_num```.
+```delayStreamingStop()``` stops delayed streaming of the camera specified by ```camera_id```.
 
 It is similar to ```streamingStop()```.
 
 ### eventRecStart()
 
-> _void_ **eventRecStart**(_Integer_ camera_num, _String_ file_path, _Integer_ seconds);
+> _void_ **eventRecStart**(_Integer_ camera_id, _String_ file_path, _Integer_ seconds);
 
-```eventRecStart()``` starts event recording of the camera specified by ```camera_num```.
+```eventRecStart()``` starts event recording of the camera specified by ```camera_id```.
 
 To use it, ```delayStreamingStart()``` must be called first.
 
@@ -259,6 +259,6 @@ setTimeout(function() {
 
 ### eventRecStop()
 
-> _void_ **eventRecStop**(_Integer_ camera_num);
+> _void_ **eventRecStop**(_Integer_ camera_id);
 
-```eventRecStop()``` stops event recording of the camera specified by ```camera_num```.
+```eventRecStop()``` stops event recording of the camera specified by ```camera_id```.
