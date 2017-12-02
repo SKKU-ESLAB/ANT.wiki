@@ -1,3 +1,5 @@
+*Parent Document: [[API]]*
+
 Camera API is the set of APIs for using and managing the camera on the device.
 
 You need to load camera API module before you use its API as following.
