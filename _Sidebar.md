@@ -8,6 +8,7 @@
   * [Sensor](https://github.com/SKKU-ESLAB/ANT/wiki/API:-Sensor)
   * [Camera](https://github.com/SKKU-ESLAB/ANT/wiki/API:-Camera)
   * [Machine Learning](https://github.com/SKKU-ESLAB/ANT/wiki/API:-Machine-Learning)
+    * [Regression](https://github.com/SKKU-ESLAB/ANT/wiki/API:-Regression)
   * [I/O Device](https://github.com/SKKU-ESLAB/ANT/wiki/API:-IO-Device)
   * [File System](https://github.com/SKKU-ESLAB/ANT/wiki/API:-File-System)
 * **Getting Involved**
