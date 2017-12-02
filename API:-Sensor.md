@@ -8,7 +8,7 @@ You need to load sensor API module before you use its API as following.
 var sensorApi = require(process.env.ANT_BIN_DIR + '/api/sensor-api');
 ```
 
-### GetSensorlist()
+## GetSensorlist()
 > _Object_ **GetSensorlist**();
 
 ```GetSensorlist()``` returns the object containing the number of sensors, and those names.
@@ -17,7 +17,7 @@ You can get the number of sensors with the member, 'sensorNum', and the names of
 
 The example shows how to print all the sensor names. You can use those to get the sensor value with variable.
 
-#### Example
+### Example
 
 ```
 var sensorApi = require(process.env.ANT_BIN_DIR + '/api/sensor-api');
@@ -35,7 +35,7 @@ for(i=0; i<sensorNum; i++){
 }
 ```
 
-### Get()
+## Get()
 
 > _Object_ **Get**(_String_ sensor_name);
 
@@ -46,14 +46,14 @@ And it returns the object of sensor values, which contains the sensor values as 
 (This is because, some sensor has several sensor values such as accelerometer)
 
 
-#### Example
+### Example
 
 ```
 var sensorApi = require(process.env.ANT_BIN_DIR + '/api/sensor-api');
 var value = sensorApi.Get("TOUCH").TOUCH;
 ```
 
-### On()
+## On()
 
 > _Integer_ **On**(_String_ sensor_name, _String_ method_type, _Integer_ interval, _Function_ callback(_Object_ sensor_object));
 
@@ -68,7 +68,7 @@ Event-driven ```On()``` gets the sensor value when the value changes.
 The period is minimum interval detecting the change.
 
 
-#### Example
+### Example
 ```
 var sensorApi = require(process.env.ANT_BIN_DIR + '/api/sensor-api');
 sensorApi.On("TOUCH", "PERIODIC", 5000, function(touch) {
