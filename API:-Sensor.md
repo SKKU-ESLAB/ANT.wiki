@@ -1,6 +1,6 @@
 *Parent Document: [[API]]*
 
-Sensor API is the set of APIs for acquiring the sensor data on the device.
+**Sensor API** is the set of APIs for acquiring the sensor data on the device.
 
 You need to load sensor API module before you use its API as following.
 
