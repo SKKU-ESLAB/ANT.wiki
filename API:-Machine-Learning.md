@@ -67,15 +67,58 @@ It sets a connection of an input source(of which URI is `sourceUri`) and a input
 * Return: void
 
 ## setOnOutputAsync()
+> _void_ **setOnOutputAsync**(_Function_ callback)
+
+> **callback**: _void_ (_Object<MLDataUnit>_ outputs)
+
+It sets callback of output event which occurs after running ```InferenceUnit```.
+
+* **Argument 0**: _Function_ callback
+
+  Callback function which handles output event of machine learning inference. If callback is null, reset the callback.
+
+  * **Callback Argument 0**: _Object<MLDataUnit>_ outputs
+
+* **Return**: _void_
 
 ## startAsync()
+> _void_ **startAsync**(_Function_ callback)
+
+> **callback**: _void_ (_void_)
+
+It starts the execution of ```InferenceUnit```.
+* **Argument 0**: _Function_ callback
+  * Callback function when the command is finished
+* **Return**: _void_
 
 ## stopAsync()
+> void **stopAsync**(_Function_ callback)
+
+> **callback**: _void_ (_void_)
+
+It stops the execution of ```InferenceUnit```.
+
+* **Argument 0**: _Function_ callback
+  * Callback function when the command is finished
+* **Return**: _void_
 
 ## unloadAsync()
+> _void_ **unloadAsync**(_Function_ callback)
 
-## getResourceUsageAsync()
+> **callback**: _void_ (_void_)
+
+It unloads the ```InferenceUnit```.
+
+* **Argument 0**: _Function_ callback
+  * Callback function when the command is finished
+* **Return**: _void_
 
 ## name
+> _String_ name
+
+Human-readable name of ```InferenceUnit```
 
 ## type
+> _String_ type
+
+The type of ```InferenceUnit```
