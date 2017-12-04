@@ -1,1 +1,1 @@
-I/O Device API
+For now, I/O Device API of ANT framework is based on [```wiringpi``` module of node.js](https://www.npmjs.com/package/wiringpi).
