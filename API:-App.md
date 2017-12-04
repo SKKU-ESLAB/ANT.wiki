@@ -1,6 +1,6 @@
 *Parent Document: [[API]]*
 
-App API is the set of APIs for managing application's life-cycle states.
+**App API** is the set of APIs for managing application's life-cycle states.
 
 You need to load app API module before you use its API as following.
 
