@@ -1,6 +1,6 @@
 *Parent Document: [[API]]*
 
-Machine Learning API is the set of APIs for running inference with leveraging machine learning algorithms.
+Machine Learning API is the set of APIs for running inference with leveraging machine learning algorithms such as ANN(artificial neural networks), DNN(deep neural networks).
 
 # MLAPI Object
 
