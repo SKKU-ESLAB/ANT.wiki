@@ -9,7 +9,7 @@
   * [Camera](https://github.com/SKKU-ESLAB/ANT/wiki/API:-Camera)
   * [Machine Learning](https://github.com/SKKU-ESLAB/ANT/wiki/API:-Machine-Learning)
     * [Regression](https://github.com/SKKU-ESLAB/ANT/wiki/API:-Regression)
-  * [Network](https://github.com/SKKU-ESLAB/ANT/wiki/API:-Network)
+  * [Communication](https://github.com/SKKU-ESLAB/ANT/wiki/API:-Communication)
   * [I/O Device](https://github.com/SKKU-ESLAB/ANT/wiki/API:-IO-Device)
   * [File System](https://github.com/SKKU-ESLAB/ANT/wiki/API:-File-System)
 * **Getting Involved**
