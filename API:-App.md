@@ -8,6 +8,8 @@ You need to load app API module before you use its API as following.
 var appApi = require(process.env.ANT_BIN_DIR + 'ant').app();
 ```
 
+## onLaunch()
+
 ## onTermination()
 
 > _void_ **onTermination**(_Function_ onTerminationCallback())
@@ -24,3 +26,5 @@ appApi.onTermination(function () {
   console.log("This function is called before this app is terminated.");
 });
 ```
+
+## appReady()
