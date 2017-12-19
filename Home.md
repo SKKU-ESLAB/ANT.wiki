@@ -6,6 +6,12 @@ Welcome to the ANT(AI-based Networked Things) Framework wiki!
 * [License](https://github.com/SKKU-ESLAB/ANT/wiki/License)
 * [Release Note](https://github.com/SKKU-ESLAB/ANT/wiki/Release-Note)
 
+# Supported Development Boards
+* Nvidia Tegra TX1
+* Nvidia Tegra TX2
+* Raspberry Pi 2
+* Raspberry Pi 3
+
 # Documentations
 * [Getting Started](https://github.com/SKKU-ESLAB/ANT/wiki/Getting-Started)
 * [API](https://github.com/SKKU-ESLAB/ANT/wiki/API)
