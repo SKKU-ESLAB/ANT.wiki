@@ -11,6 +11,8 @@ Welcome to the ANT(AI-based Networked Things) Framework wiki!
 * Nvidia Tegra TX2
 * Raspberry Pi 2
 * Raspberry Pi 3
+* Odroid-XU3
+* Odroid-XU4
 
 # Documentations
 * [Getting Started](https://github.com/SKKU-ESLAB/ANT/wiki/Getting-Started)
