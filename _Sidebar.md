@@ -6,10 +6,13 @@
   * [Raspberry Pi 3 Beginner Guide](https://github.com/SKKU-ESLAB/ANT/wiki/Raspberry-Pi-3-Beginner-Guide)
 * [API](https://github.com/SKKU-ESLAB/ANT/wiki/API)
   * [App](https://github.com/SKKU-ESLAB/ANT/wiki/API:-App)
+  * Remote UI
   * [Sensor](https://github.com/SKKU-ESLAB/ANT/wiki/API:-Sensor)
   * [Camera](https://github.com/SKKU-ESLAB/ANT/wiki/API:-Camera)
   * [Machine Learning](https://github.com/SKKU-ESLAB/ANT/wiki/API:-Machine-Learning)
   * [Communication](https://github.com/SKKU-ESLAB/ANT/wiki/API:-Communication)
+  * Cloud
+  * Resource
   * [I/O Device](https://github.com/SKKU-ESLAB/ANT/wiki/API:-IO-Device)
   * [File System](https://github.com/SKKU-ESLAB/ANT/wiki/API:-File-System)
 * **Getting Involved**
