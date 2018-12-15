@@ -7,7 +7,7 @@
 * [API](https://github.com/SKKU-ESLAB/ANT/wiki/API)
   * [App](https://github.com/SKKU-ESLAB/ANT/wiki/API:-App)
   * Remote UI
-  * [Sensor](https://github.com/SKKU-ESLAB/ANT/wiki/API:-Sensor)
+  * [Sensor and Sensor DB](https://github.com/SKKU-ESLAB/ANT/wiki/API:-Sensor)
   * [Camera](https://github.com/SKKU-ESLAB/ANT/wiki/API:-Camera)
   * [Machine Learning](https://github.com/SKKU-ESLAB/ANT/wiki/API:-Machine-Learning)
   * [Communication](https://github.com/SKKU-ESLAB/ANT/wiki/API:-Communication)
