@@ -2,6 +2,12 @@
 
 Welcome to the ANT(AI-based Networked Things) Framework wiki!
 
+***
+
+_ANT Wiki has obsolete information now. It requires updates for new ANT Lite._
+
+***
+
 # About
 * [License](https://github.com/SKKU-ESLAB/ANT/wiki/License)
 * [Release Note](https://github.com/SKKU-ESLAB/ANT/wiki/Release-Note)
