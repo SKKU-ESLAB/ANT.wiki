@@ -1,9 +1,3 @@
-***
-
-_ANT Wiki has obsolete information now. It requires updates for new ANT Lite._
-
-***
-
 <img src="https://user-images.githubusercontent.com/1433126/30963956-69e376c4-a48a-11e7-847f-ec110b9572d2.png" width="30%" align="right">
 
 Welcome to the ANT(AI-based Networked Things) Framework wiki!
