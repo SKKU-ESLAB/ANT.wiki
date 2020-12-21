@@ -6,6 +6,8 @@ Submodules in ANT framework communicates each other by the Resource API.
 
 Resource API routes the resource request/response messages to the destination resource, and then internally calls IPC or RPC functions.
 
+In ANT Classic, since resource library can be accessed by only native-C function call, it is difficult to use the resource interfaces. On the other hand, ANT Lite provides JavaScript-based resource API for easier application of resource interfaces.
+
 You need to load resource API module before you use its API as following.
 
 ```
