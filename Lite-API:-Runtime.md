@@ -5,7 +5,7 @@
 You need to load runtime API module before you use its API as following.
 
 ```
-var runtimeApi = require(process.env.ANT_BIN_DIR + 'runtime').app();
+var runtimeApi = require('ant').runtime;
 ```
 
 # App Lifecycle
