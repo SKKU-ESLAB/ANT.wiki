@@ -10,10 +10,10 @@ var remoteUiApi = require(process.env.ANT_BIN_DIR + 'remote-ui').app();
 ```
 
 # makeNotiPage()
-* NotificationPage makeNotiPage(String title)
+* NotificationPage remoteUiApi.makeNotiPage(String title)
 
 # makeConfigPage()
-* ConfigPage makeConfigPage(String title)
+* ConfigPage remoteUiApi.makeConfigPage(String title)
 
 # NotificationPage()
 * Constructor
