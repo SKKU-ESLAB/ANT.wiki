@@ -10,14 +10,11 @@ You need to load remote UI API module before you use its API as following.
 ```javascript
 var remoteUiApi = require(process.env.ANT_BIN_DIR + 'ant').remoteUI();
 ```
-
-# makeNotiPage()
+# Notification Page
+## makeNotiPage()
 * NotificationPage remoteUiApi.makeNotiPage(String title)
 
-# makeConfigPage()
-* ConfigPage remoteUiApi.makeConfigPage(String title)
-
-# NotificationPage()
+## NotificationPage()
 * Constructor
   * NotificationPage(String title)
 * Properties
@@ -35,6 +32,10 @@ var remoteUiApi = require(process.env.ANT_BIN_DIR + 'ant').remoteUI();
 ## NotificationPage.sendToCompanion()
 * NotificationPage.sendToCompanion()
 
-# ConfigPage()
+# Config Page
+## makeConfigPage()
+* ConfigPage remoteUiApi.makeConfigPage(String title)
+
+## ConfigPage()
 * Constructor
   * ConfigPage(String title)
