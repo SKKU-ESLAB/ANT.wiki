@@ -4,7 +4,7 @@
 
 You need to load sensor API module before you use its API as following.
 
-```
+```javascript
 var remoteUiApi = require(process.env.ANT_BIN_DIR + 'ant').sensor();
 ```
 
@@ -19,7 +19,7 @@ The example shows how to print all the sensor names. You can use those to get th
 
 ### Example
 
-```
+```javascript
 var sensorApi = require(process.env.ANT_BIN_DIR + '/api/sensor-api');
 var sensorList = sensorApi.GetSensorlist();
 
@@ -48,7 +48,7 @@ And it returns the object of sensor values, which contains the sensor values as 
 
 ### Example
 
-```
+```javascript
 var sensorApi = require(process.env.ANT_BIN_DIR + '/api/sensor-api');
 var value = sensorApi.Get("TOUCH").TOUCH;
 ```
@@ -69,7 +69,7 @@ The period is minimum interval detecting the change.
 
 
 ### Example
-```
+```javascript
 var sensorApi = require(process.env.ANT_BIN_DIR + '/api/sensor-api');
 sensorApi.On("TOUCH", "PERIODIC", 5000, function(touch) {
   console.log("Callback came!");
