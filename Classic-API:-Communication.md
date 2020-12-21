@@ -1,4 +1,4 @@
-*Parent Document: [[API]]*
+*Parent Document: [[ANT APIs]]*
 
 **Communication API** is the set of APIs for sending or receiving message via network communication.
 
