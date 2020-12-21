@@ -33,7 +33,15 @@ There is example applications to implement a OCF server or a OCF client.
 
 ## OCFAdapter.onPrepareEventLoop()
 * void OCFAdapter.onPrepareEventLoop(Function handler)
-  * Set the event handler called when the OCF thread's event loop becomes ready.
+  * Set the event handler called when the OCF thread's event loop becomes ready. The handler usually sets the platform or devices provided by this OCF adapter.
+  * Example:
+```javascript
+var oa = OCFAPI.getAdapter();
+oa.onPrepareEventLoop(function () {
+  oa.setPlatform('ant');
+  oa.addDevice('/oic/d', 'oic.wk.d', 'Client', 'ocf.1.0.0', 'ocf.res.1.0.0');
+});
+```
 
 ## OCFAdapter.start()
 * void OCFAdapter.start()
@@ -66,45 +74,71 @@ There is example applications to implement a OCF server or a OCF client.
 # OCF Representation
 
 ## OCFAdapter.repStartRootObject()
+* void OCFAdapter.repStartRootObject(void)
 
 ## OCFAdapter.repSet()
+* void OCFAdapter.repSet(String key, [Boolean, Number, String] value)
+  * **Argument 1**: String key
+  * **Argument 2**: [Boolean, Number, String] value
 
 ## OCFAdapter.repEndRootObject()
+* void OCFAdapter.repEndRootObject(void)
 
 # OCF Server
 ## OCFAdapter.onPrepareServer()
+* void OCFAdapter.onPrepareServer(Function handler)
 
 ## OCFAPI.createResource()
+* OCFResource OCFAdapter.createResource(String device, String name, String uri, Array<String> types, Array<String> interfaceMasks)
 
 ## OCFAdapter.addResource()
+* void OCFAdapter.addResource(OCFResource resource)
 
 ## OCFAdapter.deleteResource()
+* void OCFAdapter.deleteResource(OCFResource resource)
 
 ## OCFAdapter.getResources()
+* OCFResource OCFAdapter.getResources()
 
 ## OCFAdapter.sendResponse()
+* void OCFAdapter.sendResponse(OCFRequest request, Integer statusCode)
 
 # OCF Client
 ## OCFAdapter.onPrepareClient()
+* void OCFAdapter.onPrepareClient(Function handler)
 
 ## OCFAdapter.discovery()
+* Boolean OCFAdapter.discovery(String resourceType, Function handler)
+
+## OCFAdapter.discoveryAll()
+* Boolean OCFAdapter.discoveryAll(Function handler)
 
 ## OCFAdapter.stopDiscovery()
+* Boolean OCFAdapter.stopDiscovery(void)
 
 ## OCFAdapter.isDiscovering()
+* Boolean OCFAdapter.isDiscovering()
 
 ## OCFAdapter.observe()
+* Boolean OCFAdapter.observe(OCFEndpoint endpoint, String uri, Function handler, String query, String qos)
 
 ## OCFAdapter.stopObserve()
+* Boolean OCFAdapter.stopObserve(OCFEndpoint endpoint, String uri)
 
 ## OCFAdapter.get()
+* Boolean OCFAdapter.get(OCFEndpoint endpoint, String uri, Function handler, String query, String qos)
 
 ## OCFAdapter.delete()
+* Boolean OCFAdapter.delete(OCFEndpoint endpoint, String uri, Function handler, String query, String qos)
 
 ## OCFAdapter.initPost()
+* Boolean OCFAdapter.initPost(OCFEndpoint endpoint, String uri, Function handler, String query, String qos)
 
 ## OCFAdapter.post()
+* Boolean OCFAdapter.post(void)
 
 ## OCFAdapter.initPut()
+* Boolean OCFAdapter.initPut(OCFEndpoint endpoint, String uri, Function handler, String query, String qos)
 
 ## OCFAdapter.put()
+* Boolean OCFAdapter.put(void)
