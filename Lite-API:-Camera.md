@@ -8,6 +8,14 @@ You need to load camera API module before you use its API as following.
 var cameraAPI = require('ant').camera;
 ```
 
-# Camera
+# Basic Camera Element
+## CameraAPI.createCameraElement()
 
-# Sensor
+# Device-specific Camera Element
+## CameraAPI.createRPiCameraElement()
+
+## CameraAPI.createV4L2CameraElement()
+
+## CameraAPI.createNvidiaCameraElement()
+
+## CameraAPI.createTestCameraElement()
