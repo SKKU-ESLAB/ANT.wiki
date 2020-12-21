@@ -4,6 +4,6 @@
 
 You need to load cloud API module before you use its API as following.
 
-```
+```javascript
 var cameraApi = require(process.env.ANT_BIN_DIR + '/api/cloud');
 ```
