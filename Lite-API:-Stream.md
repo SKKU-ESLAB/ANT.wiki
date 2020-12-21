@@ -11,5 +11,29 @@ var streamAPI = require('ant').stream;
 ```
 
 # Pipeline
+## StreamAPI.createPipeline()
+
+## Pipeline.binAdd()
+
+## Pipeline.setState()
+
+## Pipeline.linkMany()
+
+## Pipeline.unref()
 
 # Element
+## StreamAPI.createElement()
+
+## Element.setProperty()
+
+## Element.setCapsProperty()
+
+## Element.connectSignal()
+
+## Element.link()
+
+# Common
+## StreamAPI.initialize()
+## StreamAPI.finalize()
+## StreamAPI.isInitialized()
+## StreamAPI.callDbusMethod()
