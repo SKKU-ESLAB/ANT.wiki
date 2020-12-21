@@ -23,7 +23,7 @@ ANT API is the programming interface for machine learning applications running o
 * [Machine Learning](https://github.com/SKKU-ESLAB/ANT/wiki/Lite-API:-Machine-Learning)
 * [Remote UI](https://github.com/SKKU-ESLAB/ANT/wiki/Lite-API:-Remote-UI)
 * [Stream](https://github.com/SKKU-ESLAB/ANT/wiki/Lite-API:-Stream)
-* [Camera/Sensor](https://github.com/SKKU-ESLAB/ANT/wiki/Lite-API:-Camera-Sensor)
+* [Camera](https://github.com/SKKU-ESLAB/ANT/wiki/Lite-API:-Camera)
 * [OCF](https://github.com/SKKU-ESLAB/ANT/wiki/Lite-API:-OCF)
 * [CoAP](https://github.com/SKKU-ESLAB/ANT/wiki/Lite-API:-CoAP)
 * [LWM2M](https://github.com/SKKU-ESLAB/ANT/wiki/Lite-API:-LWM2M)
