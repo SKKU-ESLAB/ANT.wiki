@@ -24,7 +24,7 @@
     * [Resource](https://github.com/SKKU-ESLAB/ANT/wiki/Lite-API:-Resource)
     * [Runtime](https://github.com/SKKU-ESLAB/ANT/wiki/Lite-API:-Runtime)
     * [Stream](https://github.com/SKKU-ESLAB/ANT/wiki/Lite-API:-Stream)
-    * [Camera/Sensor](https://github.com/SKKU-ESLAB/ANT/wiki/Lite-API:-CameraSensor)
+    * [Camera/Sensor](https://github.com/SKKU-ESLAB/ANT/wiki/Lite-API:-Camera-Sensor)
     * [OCF](https://github.com/SKKU-ESLAB/ANT/wiki/Lite-API:-OCF)
     * [CoAP](https://github.com/SKKU-ESLAB/ANT/wiki/Lite-API:-CoAP)
     * [LWM2M](https://github.com/SKKU-ESLAB/ANT/wiki/Lite-API:-LWM2M)
