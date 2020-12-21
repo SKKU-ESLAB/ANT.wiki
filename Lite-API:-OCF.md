@@ -10,71 +10,101 @@ You need to load OCF API module before you use its API as following.
 var ocfAPI = require('ocf');
 ```
 
+There is example applications to implement a OCF server or a OCF client.
+* ```apps/ocf_client.js```
+* ```apps/ocf_server.js```
+* ```apps/ocf_client_multi.js```
+* ```apps/ocf_server_multi.js```
+
 # OCF Common
-## OCFAdapter OCF.getAdapter()
+## OCF.getAdapter()
+* OCFAdapter OCFAdapter(void)
+  * Get the singleton OCF adapter. OCF adapter manages the event loop of a OCF client and a OCF server.
+  * **Return**: OCFAdapter
+    - Resulting OCFAdapter object
 
-## void OCFAdapter.initialize()
+## OCFAdapter.initialize()
+* void OCFAdapter.initialize(void)
+  * Initialize the OCF adapter. It sets the internal data structures managed by OCF thread.
 
-## void OCFAdapter.deinitialize()
+## OCFAdapter.deinitialize()
+* void OCFAdapter.deinitialize(void)
+  * Deinitialize the OCF adapter. It resets the internal data structures managed by OCF thread.
 
-## void OCFAdapter.setPlatform()
+## OCFAdapter.onPrepareEventLoop()
+* void OCFAdapter.onPrepareEventLoop(Function handler)
+  * Set the event handler called when the OCF thread's event loop becomes ready.
 
-## void OCFAdapter.getPlatform()
+## OCFAdapter.start()
+* void OCFAdapter.start()
+  * Start the OCF adapter and launch the OCF thread.
 
-## void OCFAdapter.addDevice()
+## OCFAdapter.stop()
+* void OCFAdapter.stop()
+  * Stop the OCF adapter and terminate the OCF thread.
 
-## void OCFAdapter.getDevices()
+## OCFAdapter.setPlatform()
+* void OCFAdapter.setPlatform(String mfgName)
+  * Set this device's platform type
 
-## void OCFAdapter.getDevice()
+## OCFAdapter.getPlatform()
+* String OCFAdapter.getPlatform()
+  * Get this device's platform type
 
-## void OCFAdapter.onPrepareEventLoop()
+## OCFAdapter.addDevice()
+* void OCFAdapter.addDevice(String URI, String resourceType, String name, String specVersion, String dataModelVersion)
+  * Add a device resource that this OCF adapter serves
 
-## void OCFAdapter.start()
+## OCFAdapter.getDevices()
+* Array<OCFDevice> OCFAdapter.getDevices()
+  * Get the device resources that this OCF adapter is or will be serving
 
-## void OCFAdapter.stop()
+## OCFAdapter.getDevice()
+* OCFDevice OCFAdapter.getDevice(Integer index)
+  * Get a specific device resource that this OCF adapter is or will be serving
 
 # OCF Representation
 
-## void OCFAdapter.repStartRootObject()
+## OCFAdapter.repStartRootObject()
 
-## void OCFAdapter.repSet()
+## OCFAdapter.repSet()
 
-## void OCFAdapter.repEndRootObject()
+## OCFAdapter.repEndRootObject()
 
 # OCF Server
-## void OCFAdapter.onPrepareServer()
+## OCFAdapter.onPrepareServer()
 
-## OCFResource OCF.createResource()
+## OCF.createResource()
 
-## void OCFAdapter.addResource()
+## OCFAdapter.addResource()
 
-## void OCFAdapter.deleteResource()
+## OCFAdapter.deleteResource()
 
-## void OCFAdapter.getResources()
+## OCFAdapter.getResources()
 
-## void OCFAdapter.sendResponse()
+## OCFAdapter.sendResponse()
 
 # OCF Client
-## void OCFAdapter.onPrepareClient()
+## OCFAdapter.onPrepareClient()
 
-## void OCFAdapter.discovery()
+## OCFAdapter.discovery()
 
-## void OCFAdapter.stopDiscovery()
+## OCFAdapter.stopDiscovery()
 
-## void OCFAdapter.isDiscovering()
+## OCFAdapter.isDiscovering()
 
-## void OCFAdapter.observe()
+## OCFAdapter.observe()
 
-## void OCFAdapter.stopObserve()
+## OCFAdapter.stopObserve()
 
-## void OCFAdapter.get()
+## OCFAdapter.get()
 
-## void OCFAdapter.delete()
+## OCFAdapter.delete()
 
-## void OCFAdapter.initPost()
+## OCFAdapter.initPost()
 
-## void OCFAdapter.post()
+## OCFAdapter.post()
 
-## void OCFAdapter.initPut()
+## OCFAdapter.initPut()
 
-## void OCFAdapter.put()
+## OCFAdapter.put()
