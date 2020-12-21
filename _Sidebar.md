@@ -5,29 +5,29 @@
 * [**Getting Started**](https://github.com/SKKU-ESLAB/ANT/wiki/Getting-Started)
   * [Raspberry Pi 3 Beginner Guide](https://github.com/SKKU-ESLAB/ANT/wiki/Raspberry-Pi-3-Beginner-Guide)
 * [ANT APIs](https://github.com/SKKU-ESLAB/ANT/wiki/ANT-APIs)
-  * ANT Lite API
-    * Companion
-    * Gateway
-    * Machine Learning
-    * Remote UI
-    * Resource
-    * Runtime
-    * Stream
-    * Camera/Sensor
-    * OCF
-    * CoAP
-    * LWM2M
   * ANT Classic API
-    * [App](https://github.com/SKKU-ESLAB/ANT/wiki/API:-App)
-    * Remote UI
-    * [Sensor and Sensor DB](https://github.com/SKKU-ESLAB/ANT/wiki/API:-Sensor)
-    * [Camera](https://github.com/SKKU-ESLAB/ANT/wiki/API:-Camera)
-    * [Machine Learning](https://github.com/SKKU-ESLAB/ANT/wiki/API:-Machine-Learning)
-    * [Communication](https://github.com/SKKU-ESLAB/ANT/wiki/API:-Communication)
-    * Cloud
-    * Resource
-    * [I/O Device](https://github.com/SKKU-ESLAB/ANT/wiki/API:-IO-Device)
-    * [File System](https://github.com/SKKU-ESLAB/ANT/wiki/API:-File-System)
+    * [App](https://github.com/SKKU-ESLAB/ANT/wiki/Classic-API:-App)
+    * [Remote UI](https://github.com/SKKU-ESLAB/ANT/wiki/API:-Remote-UI)
+    * [Sensor and Sensor DB](https://github.com/SKKU-ESLAB/ANT/wiki/Classic-API:-Sensor)
+    * [Camera](https://github.com/SKKU-ESLAB/ANT/wiki/Classic-API:-Camera)
+    * [Machine Learning](https://github.com/SKKU-ESLAB/ANT/wiki/Classic-API:-Machine-Learning)
+    * [Communication](https://github.com/SKKU-ESLAB/ANT/wiki/Classic-API:-Communication)
+    * [Cloud](https://github.com/SKKU-ESLAB/ANT/wiki/Classic-API:-Cloud)
+    * [Resource](https://github.com/SKKU-ESLAB/ANT/wiki/Classic-API:-Resource)
+    * [I/O Device](https://github.com/SKKU-ESLAB/ANT/wiki/Classic-API:-IO-Device)
+    * [File System](https://github.com/SKKU-ESLAB/ANT/wiki/Classic-API:-File-System)
+  * ANT Lite API
+    * [Companion](https://github.com/SKKU-ESLAB/ANT/wiki/Lite-API:-Companion)
+    * [Gateway](https://github.com/SKKU-ESLAB/ANT/wiki/Lite-API:-Gateway)
+    * [Machine Learning](https://github.com/SKKU-ESLAB/ANT/wiki/Lite-API:-Machine-Learning)
+    * [Remote UI](https://github.com/SKKU-ESLAB/ANT/wiki/Lite-API:-Remote-UI)
+    * [Resource](https://github.com/SKKU-ESLAB/ANT/wiki/Lite-API:-Resource)
+    * [Runtime](https://github.com/SKKU-ESLAB/ANT/wiki/Lite-API:-Runtime)
+    * [Stream](https://github.com/SKKU-ESLAB/ANT/wiki/Lite-API:-Stream)
+    * [Camera/Sensor](https://github.com/SKKU-ESLAB/ANT/wiki/Lite-API:-CameraSensor)
+    * [OCF](https://github.com/SKKU-ESLAB/ANT/wiki/Lite-API:-OCF)
+    * [CoAP](https://github.com/SKKU-ESLAB/ANT/wiki/Lite-API:-CoAP)
+    * [LWM2M](https://github.com/SKKU-ESLAB/ANT/wiki/Lite-API:-LWM2M)
 * **Getting Involved**
   * [Development Process](https://github.com/SKKU-ESLAB/ANT/wiki/Development-Process)
   * [ANT Coding Style](https://github.com/SKKU-ESLAB/ANT/wiki/ANT-Coding-Guide)
