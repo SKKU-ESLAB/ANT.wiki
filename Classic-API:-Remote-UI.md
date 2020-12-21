@@ -1,9 +1,11 @@
 *Parent Document: [[ANT APIs]]*
 
 
-**App API** is the set of APIs for managing application's life-cycle states.
+**Remote UI API** is the set of APIs for displaying the output of IoT applications onto companion device's screen.
 
-You need to load app API module before you use its API as following.
+As now, ANT supports Android-based smartphones as the companion devices of the ANT framework.
+
+You need to load remote UI API module before you use its API as following.
 
 ```
 var remoteUiApi = require(process.env.ANT_BIN_DIR + 'remote-ui').app();
