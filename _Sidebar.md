@@ -10,7 +10,7 @@
     * [Sensor](https://github.com/SKKU-ESLAB/ANT/wiki/Classic-API:-Sensor)
     * [Camera](https://github.com/SKKU-ESLAB/ANT/wiki/Classic-API:-Camera)
     * [Machine Learning](https://github.com/SKKU-ESLAB/ANT/wiki/Classic-API:-Machine-Learning)
-    * [Remote UI](https://github.com/SKKU-ESLAB/ANT/wiki/API:-Remote-UI)
+    * [Remote UI](https://github.com/SKKU-ESLAB/ANT/wiki/Classic-API:-Remote-UI)
     * [Cloud](https://github.com/SKKU-ESLAB/ANT/wiki/Classic-API:-Cloud)
     * [Resource](https://github.com/SKKU-ESLAB/ANT/wiki/Classic-API:-Resource)
     * [Communication](https://github.com/SKKU-ESLAB/ANT/wiki/Classic-API:-Communication)
