@@ -12,7 +12,6 @@
     * [Machine Learning](https://github.com/SKKU-ESLAB/ANT/wiki/Classic-API:-Machine-Learning)
     * [Remote UI](https://github.com/SKKU-ESLAB/ANT/wiki/Classic-API:-Remote-UI)
     * [Cloud](https://github.com/SKKU-ESLAB/ANT/wiki/Classic-API:-Cloud)
-    * [Resource](https://github.com/SKKU-ESLAB/ANT/wiki/Classic-API:-Resource)
     * [Communication](https://github.com/SKKU-ESLAB/ANT/wiki/Classic-API:-Communication)
     * [I/O Device](https://github.com/SKKU-ESLAB/ANT/wiki/Classic-API:-IO-Device)
     * [File System](https://github.com/SKKU-ESLAB/ANT/wiki/Classic-API:-File-System)
