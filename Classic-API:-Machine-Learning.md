@@ -1,4 +1,4 @@
-*Parent Document: [[API]]*
+*Parent Document: [[ANT APIs]]*
 
 **Machine Learning API** is the set of APIs for running inference with leveraging machine learning algorithms such as ANN(artificial neural networks), DNN(deep neural networks).
 
