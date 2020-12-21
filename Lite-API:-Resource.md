@@ -14,4 +14,51 @@ var resourceAPI = require('ant').resource;
 
 # Resource Client
 
+## requestGet()
+> **requestGet**(String targetUri, String message, Function onResourceResponse);
+
+### Example
+
+```javascript
+var onReceiveMessage = function (method, targetUri, message) {
+  var startTime = parseInt(message);
+  var endTime = new Date().valueOf();
+  var timeMS = endTime - startTime;
+  totalCount++;
+  console.log(
+    '(' +
+      totalCount +
+      ')' +
+      'Resource API mode elapsed time: ' +
+      timeMS +
+      'ms'
+  );
+};
+
+var startTimeValue = new Date().valueOf();
+var startTime = '**ResourceBench** ' + startTimeValue;
+resourceAPI.requestGet('/resourcebench', startTime, onReceiveMessage);
+```
+
+## requestPost()
+> **requestPost**(String targetUri, String message, Function onResourceResponse);
+
+### Example
+
+```javascript
+ANTRemoteUI.prototype.setStreamingViewPipeline = function (pipeline, handler) {
+  resourceAPI.requestPost(
+    '/remoteui/streamingview/pipeline',
+    pipeline,
+    handler
+  );
+};
+```
+
+## requestPut()
+> **requestPut**(String targetUri, String message, Function onResourceResponse);
+
+## requestDelete()
+> **requestDelete**(String targetUri, String message, Function onResourceResponse);
+
 # Resource Server
