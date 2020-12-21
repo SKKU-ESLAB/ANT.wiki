@@ -6,7 +6,7 @@
 
 You need to load machine learning API(MLAPI) object before you use its API as following. With MLAPI, you can retrieve ```MLAPIInferenceUnit``` object from this ```MLAPI``` object.
 
-```
+```javascript
 var mlApi = require(process.env.ANT_BIN_DIR + 'ant').ml();
 ```
 
