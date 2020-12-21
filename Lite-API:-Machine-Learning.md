@@ -24,6 +24,11 @@ var mlAPI = require('ant').ml;
 
 # ML Utility
 
-## toFloatArray(Array buffer)
-## getMaxOfBuffer(Array Buffer, String type)
-## downloadModel(String modelUrl, String overwriteIfExists)
+## toFloatArray()
+- Array toFloatArray(Array buffer)
+
+## getMaxOfBuffer()
+- Object getMaxOfBuffer(Array Buffer, String type)
+
+## downloadModel()
+- String downloadModel(String modelUrl, String overwriteIfExists)
