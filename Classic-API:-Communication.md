@@ -6,7 +6,7 @@ For now, the messages are transmitted via **adaptive connection** switching Blue
 
 You need to load communication API module before you use its API as following.
 
-```
+```javascript
 var commApi = require(process.env.ANT_BIN_DIR + 'ant').comm();
 ```
 
