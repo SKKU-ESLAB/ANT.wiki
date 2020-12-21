@@ -17,8 +17,8 @@ There is example applications to implement a OCF server or a OCF client.
 * ```apps/ocf_server_multi.js```
 
 # OCF Common
-## OCF.getAdapter()
-* OCFAdapter OCFAdapter(void)
+## OCFAPI.getAdapter()
+* OCFAdapter OCFAPI.getAdapter(void)
   * Get the singleton OCF adapter. OCF adapter manages the event loop of a OCF client and a OCF server.
   * **Return**: OCFAdapter
     - Resulting OCFAdapter object
@@ -74,7 +74,7 @@ There is example applications to implement a OCF server or a OCF client.
 # OCF Server
 ## OCFAdapter.onPrepareServer()
 
-## OCF.createResource()
+## OCFAPI.createResource()
 
 ## OCFAdapter.addResource()
 
