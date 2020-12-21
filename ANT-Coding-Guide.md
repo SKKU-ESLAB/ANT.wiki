@@ -1,4 +1,4 @@
-# ANT C++ Coding Guide
+# ANT Coding Guide
 You have to contribute to the ANT framework project with following ANT C++ Coding Guide.
 
 For now, ANT C++ Coding Guide is based on [Google C++ Style Guide](https://google.github.io/styleguide/cppguide.html).
