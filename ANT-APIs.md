@@ -7,8 +7,11 @@ ANT API is the programming interface for machine learning applications running o
 * [Sensor](https://github.com/SKKU-ESLAB/ANT/wiki/Classic-API:-Sensor)
 * [Camera](https://github.com/SKKU-ESLAB/ANT/wiki/Classic-API:-Camera)
 * [Machine Learning](https://github.com/SKKU-ESLAB/ANT/wiki/Classic-API:-Machine-Learning)
+* [Remote UI](https://github.com/SKKU-ESLAB/ANT/wiki/Classic-API:-Remote-UI)
+* [Cloud](https://github.com/SKKU-ESLAB/ANT/wiki/Classic-API:-Cloud)
 
 ## Low-level APIs
+* [Resource](https://github.com/SKKU-ESLAB/ANT/wiki/Classic-API:-Resource)
 * [Communication](https://github.com/SKKU-ESLAB/ANT/wiki/Classic-API:-Communication)
 * [I/O Device](https://github.com/SKKU-ESLAB/ANT/wiki/Classic-API:-IO-Device)
 * [File System](https://github.com/SKKU-ESLAB/ANT/wiki/Classic-API:-File-System)
