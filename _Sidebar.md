@@ -4,7 +4,7 @@
   * [Release Note](https://github.com/SKKU-ESLAB/ANT/wiki/Release-Note)
 * [**Getting Started**](https://github.com/SKKU-ESLAB/ANT/wiki/Getting-Started)
   * [Raspberry Pi 3 Beginner Guide](https://github.com/SKKU-ESLAB/ANT/wiki/Raspberry-Pi-3-Beginner-Guide)
-* [API](https://github.com/SKKU-ESLAB/ANT/wiki/API)
+* [ANT Classic API](https://github.com/SKKU-ESLAB/ANT/wiki/ANT-Classic-API)
   * [App](https://github.com/SKKU-ESLAB/ANT/wiki/API:-App)
   * Remote UI
   * [Sensor and Sensor DB](https://github.com/SKKU-ESLAB/ANT/wiki/API:-Sensor)
