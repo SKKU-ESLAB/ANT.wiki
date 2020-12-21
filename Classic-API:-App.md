@@ -1,4 +1,4 @@
-*Parent Document: [[API]]*
+*Parent Document: [[ANT APIs]]*
 
 **App API** is the set of APIs for managing application's life-cycle states.
 
