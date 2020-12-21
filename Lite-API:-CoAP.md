@@ -11,7 +11,7 @@ var coapAPI = require('coap');
 ```
 
 # CoAP Server
-## CoAP.createServer()
+## CoAPAPI.createServer()
 * CoAPServer CoAPAPI.createServer()
 
 ## CoAPServer.onEvent()
@@ -27,7 +27,7 @@ var coapAPI = require('coap');
 * String CoAPResponse.get()
 
 # CoAP Client
-## CoAP.request()
+## CoAPAPI.request()
 * CoAPRequest CoAPAPI.request(String url, String method)
 
 ## CoAPRequest.onEvent()
