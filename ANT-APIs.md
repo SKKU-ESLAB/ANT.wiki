@@ -1,17 +1,17 @@
 ANT API is the programming interface for machine learning applications running on IoT devices.
 
 # ANT Lite API List
-* Companion
-* Gateway
-* Machine Learning
-* Remote UI
-* Resource
-* Runtime
-* Stream
-* Camera/Sensor
-* OCF
-* CoAP
-* LWM2M
+* [Runtime](https://github.com/SKKU-ESLAB/ANT/wiki/Lite-API:-Runtime)
+* [Resource](https://github.com/SKKU-ESLAB/ANT/wiki/Lite-API:-Resource)
+* [Companion](https://github.com/SKKU-ESLAB/ANT/wiki/Lite-API:-Companion)
+* [Gateway](https://github.com/SKKU-ESLAB/ANT/wiki/Lite-API:-Gateway)
+* [Machine Learning](https://github.com/SKKU-ESLAB/ANT/wiki/Lite-API:-Machine-Learning)
+* [Remote UI](https://github.com/SKKU-ESLAB/ANT/wiki/Lite-API:-Remote-UI)
+* [Stream](https://github.com/SKKU-ESLAB/ANT/wiki/Lite-API:-Stream)
+* [Camera/Sensor](https://github.com/SKKU-ESLAB/ANT/wiki/Lite-API:-Camera-Sensor)
+* [OCF](https://github.com/SKKU-ESLAB/ANT/wiki/Lite-API:-OCF)
+* [CoAP](https://github.com/SKKU-ESLAB/ANT/wiki/Lite-API:-CoAP)
+* [LWM2M](https://github.com/SKKU-ESLAB/ANT/wiki/Lite-API:-LWM2M)
 
 # ANT Classic API List
 
