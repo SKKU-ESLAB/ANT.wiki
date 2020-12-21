@@ -12,6 +12,6 @@ P2P-based connection (ex. Bluetooth or Wi-Fi Direct) will be supported soon.
 var companionAPI = require('ant').companion;
 ```
 
-# Connection handling
+# Connection Handling
 
-# Message transmission
+# Message Transmission
