@@ -17,4 +17,4 @@
   * [File System](https://github.com/SKKU-ESLAB/ANT/wiki/API:-File-System)
 * **Getting Involved**
   * [Development Process](https://github.com/SKKU-ESLAB/ANT/wiki/Development-Process)
-  * [ANT C++ Coding Style](https://github.com/SKKU-ESLAB/ANT/wiki/ANT-CPP-Coding-Guide)
+  * [ANT Coding Style](https://github.com/SKKU-ESLAB/ANT/wiki/ANT-Coding-Guide)
