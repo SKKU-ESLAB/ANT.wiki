@@ -26,8 +26,8 @@ var lwm2mAPI = require('lwm2m');
 # LWM2M Bootstrap Server
 ## LWM2MAPI.createBootstrapServer()
 
-## LWM2MBoostreapServer.on()
+## LWM2MBoostrapServer.on()
 
-## LWM2MBoostreapServer.configure()
+## LWM2MBoostrapServer.configure()
 
-## LWM2MBoostreapServer.start()
+## LWM2MBoostrapServer.start()
