@@ -14,4 +14,32 @@ var companionAPI = require('ant').companion;
 
 # Connection Handling
 
+## registerOnReciveMessage()
+> **registerOnReciveMessage**(Function handler);
+
+```registerOnReceiveMessage()``` registers a function to be executed when a message is received.
+
+- ```handler```: Callback function
+
+## unregisterOnReceiveMessage()
+> _Boolean_ **unregisterOnReceiveMessage**(Function handler);
+
+```unregisterOnReceiveMessage()``` removes a function to be executed when a message is received.
+
+- ```handler```: Callback function
+
+## getMyIPAddress()
+> _String_ **getMyIPAddress**(String interfaceName);
+
+```getMyIPAddress()``` returns the IP address of ```interfaceName```.
+
+- ```interfaceName```: Interface name
+
 # Message Transmission
+
+## sendMessage()
+> _Boolean_ **sendMessage**(String message);
+
+```sendMessage()``` sends a message.
+
+- ```message```: Message to send
