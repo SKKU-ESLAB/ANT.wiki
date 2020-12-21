@@ -87,6 +87,25 @@ oa.onPrepareEventLoop(function () {
 # OCF Server
 ## OCFAdapter.onPrepareServer()
 * void OCFAdapter.onPrepareServer(Function handler)
+  * Example
+```javascript
+oa.onPrepareServer(function () {
+  console.log('onPrepareServer()');
+  device = oa.getDevice(0);
+  var lightRes = ocf.createResource(
+    device,
+    'lightbulb',
+    '/light/1',
+    ['oic.r.light'],
+    [ocf.OC_IF_RW]
+  );
+  lightRes.setDiscoverable(true);
+  lightRes.setPeriodicObservable(1);
+  lightRes.setHandler(ocf.OC_GET, getLightHandler);
+  lightRes.setHandler(ocf.OC_POST, postLightHandler);
+  oa.addResource(lightRes);
+});
+```
 
 ## OCFAPI.createResource()
 * OCFResource OCFAdapter.createResource(String device, String name, String uri, Array<String> types, Array<String> interfaceMasks)
@@ -106,6 +125,12 @@ oa.onPrepareEventLoop(function () {
 # OCF Client
 ## OCFAdapter.onPrepareClient()
 * void OCFAdapter.onPrepareClient(Function handler)
+  * Example
+```javascript
+oa.onPrepareClient(function () {
+  oa.discovery('oic.r.light', onDiscovery);
+});
+```
 
 ## OCFAdapter.discovery()
 * Boolean OCFAdapter.discovery(String resourceType, Function handler)
