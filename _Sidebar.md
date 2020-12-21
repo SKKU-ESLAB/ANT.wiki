@@ -13,10 +13,10 @@
     * Resource
     * Runtime
     * Stream
+    * Camera/Sensor
     * OCF
     * CoAP
     * LWM2M
-    * Camera/Sensor
   * ANT Classic API
     * [App](https://github.com/SKKU-ESLAB/ANT/wiki/API:-App)
     * Remote UI
