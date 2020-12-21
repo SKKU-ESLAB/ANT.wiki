@@ -1,6 +1,8 @@
-ANT Classic API is the programming interface for machine learning applications running on IoT devices.
+ANT API is the programming interface for machine learning applications running on IoT devices.
 
-# API List
+# ANT Lite API List
+
+# ANT Classic API List
 
 ## High-level APIs
 * [App](https://github.com/SKKU-ESLAB/ANT/wiki/API:-App)
