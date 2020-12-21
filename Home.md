@@ -19,11 +19,3 @@ Welcome to the ANT(AI-based Networked Things) Framework wiki!
 * Raspberry Pi 3
 * Odroid-XU3
 * Odroid-XU4
-
-# Documentations
-* [Getting Started](https://github.com/SKKU-ESLAB/ANT/wiki/Getting-Started)
-* [API](https://github.com/SKKU-ESLAB/ANT/wiki/API)
-
-# Getting Involved
-* [Development Process](https://github.com/SKKU-ESLAB/ANT/wiki/Development-Process)
-* [ANT Coding Style](https://github.com/SKKU-ESLAB/ANT/wiki/ANT-Coding-Guide)
