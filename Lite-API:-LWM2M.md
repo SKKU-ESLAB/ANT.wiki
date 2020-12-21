@@ -13,5 +13,21 @@ var lwm2mAPI = require('lwm2m');
 ```
 
 # LWM2M Client
+## LWM2MAPI.createClient()
+
+## LWM2M.createSmartObject()
+
+## LWM2MClient.register()
+
+## LWM2MClient.on()
+
+## SmartObject.init()
 
 # LWM2M Bootstrap Server
+## LWM2MAPI.createBootstrapServer()
+
+## LWM2MBoostreapServer.on()
+
+## LWM2MBoostreapServer.configure()
+
+## LWM2MBoostreapServer.start()
