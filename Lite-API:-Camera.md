@@ -10,12 +10,17 @@ var cameraAPI = require('ant').camera;
 
 # Basic Camera Element
 ## CameraAPI.createCameraElement()
+- StreamAPI.Element CameraAPI.createCameraElement(String deviceType)
 
 # Device-specific Camera Element
 ## CameraAPI.createRPiCameraElement()
+- StreamAPI.Element CameraAPI.createRPiCameraElement()
 
 ## CameraAPI.createV4L2CameraElement()
+- StreamAPI.Element ObjCameraAPI.createV4L2CameraElement(String sourcePath)
 
 ## CameraAPI.createNvidiaCameraElement()
+- StreamAPI.Element CameraAPI.createNvidiaCameraElement()
 
 ## CameraAPI.createTestCameraElement()
+- StreamAPI.Element CameraAPI.createTestCameraElement()
