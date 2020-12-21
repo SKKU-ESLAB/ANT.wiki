@@ -5,7 +5,7 @@
 You need to load sensor API module before you use its API as following.
 
 ```
-var sensorApi = require(process.env.ANT_BIN_DIR + '/api/sensor-api');
+var remoteUiApi = require(process.env.ANT_BIN_DIR + 'ant').sensor();
 ```
 
 ## GetSensorlist()
