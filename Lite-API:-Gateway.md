@@ -1,11 +1,11 @@
 *Parent Document: [[ANT APIs]]*
 
-**Gateway API** comprises of gateway offloading functions and sensor directory functions.
+**Gateway API** comprises of M/L (machine learning) gateway offloading functions and sensor directory functions.
 
 ```
 var gatewayAPI = require('ant').gateway;
 ```
 
-# Gateway offloading
+# M/L Gateway Offloading
 
-# Sensor directory
+# Sensor Directory
