@@ -7,7 +7,7 @@
 * [ANT APIs](https://github.com/SKKU-ESLAB/ANT/wiki/ANT-APIs)
   * ANT Classic API
     * [App](https://github.com/SKKU-ESLAB/ANT/wiki/Classic-API:-App)
-    * [Sensor and Sensor DB](https://github.com/SKKU-ESLAB/ANT/wiki/Classic-API:-Sensor)
+    * [Sensor](https://github.com/SKKU-ESLAB/ANT/wiki/Classic-API:-Sensor)
     * [Camera](https://github.com/SKKU-ESLAB/ANT/wiki/Classic-API:-Camera)
     * [Machine Learning](https://github.com/SKKU-ESLAB/ANT/wiki/Classic-API:-Machine-Learning)
     * [Remote UI](https://github.com/SKKU-ESLAB/ANT/wiki/API:-Remote-UI)
