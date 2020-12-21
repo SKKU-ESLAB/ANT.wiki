@@ -8,7 +8,7 @@ As now, ANT supports Android-based smartphones as the companion devices of the A
 You need to load remote UI API module before you use its API as following.
 
 ```
-var remoteUiApi = require(process.env.ANT_BIN_DIR + 'remote-ui').app();
+var remoteUiApi = require(process.env.ANT_BIN_DIR + 'ant').remoteUI();
 ```
 
 # makeNotiPage()
