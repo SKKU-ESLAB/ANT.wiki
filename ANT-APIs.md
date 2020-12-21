@@ -16,15 +16,15 @@ ANT API is the programming interface for machine learning applications running o
 # ANT Classic API List
 
 ## High-level APIs
-* [App](https://github.com/SKKU-ESLAB/ANT/wiki/API:-App)
-* [Sensor](https://github.com/SKKU-ESLAB/ANT/wiki/API:-Sensor)
-* [Camera](https://github.com/SKKU-ESLAB/ANT/wiki/API:-Camera)
-* [Machine Learning](https://github.com/SKKU-ESLAB/ANT/wiki/API:-Machine-Learning)
+* [App](https://github.com/SKKU-ESLAB/ANT/wiki/Classic-API:-App)
+* [Sensor](https://github.com/SKKU-ESLAB/ANT/wiki/Classic-API:-Sensor)
+* [Camera](https://github.com/SKKU-ESLAB/ANT/wiki/Classic-API:-Camera)
+* [Machine Learning](https://github.com/SKKU-ESLAB/ANT/wiki/Classic-API:-Machine-Learning)
 
 ## Low-level APIs
-* [Communication](https://github.com/SKKU-ESLAB/ANT/wiki/API:-Communication)
-* [I/O Device](https://github.com/SKKU-ESLAB/ANT/wiki/API:-IO-Device)
-* [File System](https://github.com/SKKU-ESLAB/ANT/wiki/API:-File-System)
+* [Communication](https://github.com/SKKU-ESLAB/ANT/wiki/Classic-API:-Communication)
+* [I/O Device](https://github.com/SKKU-ESLAB/ANT/wiki/Classic-API:-IO-Device)
+* [File System](https://github.com/SKKU-ESLAB/ANT/wiki/Classic-API:-File-System)
 
 # JavaScript Basic Data Types
 There are 5 basic data types in JavaScript as following. In this document, we use those basic data types as the type of return values or parameters.
