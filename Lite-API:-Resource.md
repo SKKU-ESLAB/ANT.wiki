@@ -17,6 +17,10 @@ var resourceAPI = require('ant').resource;
 ## requestGet()
 > **requestGet**(String targetUri, String message, Function onResourceResponse);
 
+- ```targetUri```: Target URI
+- ```message```: Message to be delivered
+- ```onResourceResponse```: Function to perform when response is received
+
 ### Example
 
 ```javascript
@@ -43,6 +47,10 @@ resourceAPI.requestGet('/resourcebench', startTime, onReceiveMessage);
 ## requestPost()
 > **requestPost**(String targetUri, String message, Function onResourceResponse);
 
+- ```targetUri```: Target URI
+- ```message```: Message to be delivered
+- ```onResourceResponse```: Function to perform when response is received
+
 ### Example
 
 ```javascript
@@ -58,7 +66,15 @@ ANTRemoteUI.prototype.setStreamingViewPipeline = function (pipeline, handler) {
 ## requestPut()
 > **requestPut**(String targetUri, String message, Function onResourceResponse);
 
+- ```targetUri```: Target URI
+- ```message```: Message to be delivered
+- ```onResourceResponse```: Function to perform when response is received
+
 ## requestDelete()
 > **requestDelete**(String targetUri, String message, Function onResourceResponse);
+
+- ```targetUri```: Target URI
+- ```message```: Message to be delivered
+- ```onResourceResponse```: Function to perform when response is received
 
 # Resource Server
