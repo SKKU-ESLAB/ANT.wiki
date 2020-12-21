@@ -1,4 +1,4 @@
-*Parent Document: [[API]]*
+*Parent Document: [[ANT APIs]]*
 
 **Camera API** is the set of APIs for using and managing the camera on the device.
 
