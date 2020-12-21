@@ -7,13 +7,13 @@
 * [ANT APIs](https://github.com/SKKU-ESLAB/ANT/wiki/ANT-APIs)
   * ANT Classic API
     * [App](https://github.com/SKKU-ESLAB/ANT/wiki/Classic-API:-App)
-    * [Remote UI](https://github.com/SKKU-ESLAB/ANT/wiki/API:-Remote-UI)
     * [Sensor and Sensor DB](https://github.com/SKKU-ESLAB/ANT/wiki/Classic-API:-Sensor)
     * [Camera](https://github.com/SKKU-ESLAB/ANT/wiki/Classic-API:-Camera)
     * [Machine Learning](https://github.com/SKKU-ESLAB/ANT/wiki/Classic-API:-Machine-Learning)
-    * [Communication](https://github.com/SKKU-ESLAB/ANT/wiki/Classic-API:-Communication)
+    * [Remote UI](https://github.com/SKKU-ESLAB/ANT/wiki/API:-Remote-UI)
     * [Cloud](https://github.com/SKKU-ESLAB/ANT/wiki/Classic-API:-Cloud)
     * [Resource](https://github.com/SKKU-ESLAB/ANT/wiki/Classic-API:-Resource)
+    * [Communication](https://github.com/SKKU-ESLAB/ANT/wiki/Classic-API:-Communication)
     * [I/O Device](https://github.com/SKKU-ESLAB/ANT/wiki/Classic-API:-IO-Device)
     * [File System](https://github.com/SKKU-ESLAB/ANT/wiki/Classic-API:-File-System)
   * ANT Lite API
