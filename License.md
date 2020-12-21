@@ -19,3 +19,6 @@ The following open source software supports ANT:
 * [***fann***](https://github.com/libfann/fann) licensed under [LGPL License v2.1](https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html)
 * [***libuv***](https://github.com/libuv/libuv) licensed under MIT license
 * [***gst-rpicamsrc***](https://github.com/thaytan/gst-rpicamsrc) licensed under [LGPL License v2.1](https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html)
+* [***iotjs***](https://github.com/jerryscript-project/iotjs) licensed under [Apache v2.0](http://www.apache.org/licenses/)
+* [***TVM***](https://github.com/apache/tvm) licensed under [Apache v2.0](http://www.apache.org/licenses/)
+* [***NNStreamer***](https://github.com/nnstreamer/nnstreamer) licensed under [LGPL License v2.1](https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html)
