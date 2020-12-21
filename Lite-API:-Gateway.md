@@ -20,6 +20,11 @@ var gatewayAPI = require('ant').gateway;
   * **Return**: MLFragmentElement
     - The resulting ML fragment element. This element can be added to the pipeline by Stream API.
 # Sensor Directory and Sensor Database
+## GatewayAPI.connect()
+* void GatewayAPI.connect(void)
 ## GatewayAPI.getSensor()
+* void GatewayAPI.getSensor(String uri, Function handler)
 ## GatewayAPI.findSensor()
-## GateawyAPI.getSensorData()
+* void GatewayAPI.findSensor(String type, Function handler)
+## GatewayAPI.getSensorData()
+* void GatewayAPI.getSensorData(String uri, Function handler)
