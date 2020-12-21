@@ -1,6 +1,17 @@
 ANT API is the programming interface for machine learning applications running on IoT devices.
 
 # ANT Lite API List
+* Companion
+* Gateway
+* Machine Learning
+* Remote UI
+* Resource
+* Runtime
+* Stream
+* Camera/Sensor
+* OCF
+* CoAP
+* LWM2M
 
 # ANT Classic API List
 
