@@ -1,4 +1,4 @@
-*Parent Document: [[API]]*
+*Parent Document: [[ANT APIs]]*
 
 **Sensor API** is the set of APIs for acquiring the sensor data on the device.
 
