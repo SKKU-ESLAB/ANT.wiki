@@ -4,7 +4,7 @@
 
 You need to load runtime API module before you use its API as following.
 
-```
+```javascript
 var runtimeAPI = require('ant').runtime;
 ```
 
@@ -13,7 +13,7 @@ var runtimeAPI = require('ant').runtime;
 ## setCurrentApp()
 > _String_ **setCurrentApp**(Function on_initialize, Function on_start, Function on_stop);
 
-```setCurrentApp()`` registers functions in charge of application lifecycle in App Runtime.
+```setCurrentApp()``` registers functions in charge of application lifecycle in App Runtime.
 
 And it returns whether it succeeded in registering the app runtime.
 
@@ -25,7 +25,7 @@ It returns a ```result```(_String_) of “Success” if it succeeds in registeri
 
 ### Example
 
-```
+```javascript
 var onInitialize = function () {
   console.log("onInitialize");
 );
