@@ -9,7 +9,7 @@ Resource API routes the resource request/response messages to the destination re
 You need to load resource API module before you use its API as following.
 
 ```
-var resourceApi = require('ant').resource;
+var resourceAPI = require('ant').resource;
 ```
 
 # Resource Client
