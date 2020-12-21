@@ -8,4 +8,22 @@ var mlAPI = require('ant').ml;
 
 # Basic ML Element
 
+## createMLElement()
+- Object createMLElement(String modelPath, Array inputShapes, String inputTypes, String inputNames, Array outputShapes, String outputTypes, String outputNames, String taskName)
+
 # Task-specific ML Element
+
+## createImgClsImagenetElement()
+- Object createImgClsImagenetElement(String modelPath)
+
+## createObjDetCocoElement()
+- Object createObjDetCocoElement(string modelPath, Number resolution, Number maxBoundingBoxes)
+
+## createMLFragmentElement()
+- Object createMLFragmentElement(String modelPath, Array inputShapes, String inputTypes, String inputNames, String taskName, Number numFragments, String targetUri)
+
+# ML Utility
+
+## toFloatArray(Array buffer)
+## getMaxOfBuffer(Array Buffer, String type)
+## downloadModel(String modelUrl, String overwriteIfExists)
