@@ -25,4 +25,18 @@ It returns a ```result```(_String_) of “Success” if it succeeds in registeri
 
 ### Example
 
+```
+var onInitialize = function () {
+  console.log("onInitialize");
+);
+var onStart = function () {
+  console.log('onStart');
+);
+var onStop = function () {
+  console.log('onStop');
+};
+
+runtimeAPI.setCurrentApp(onInitialize, onStart, onStop);
+```
+
 # Misc. Utility
