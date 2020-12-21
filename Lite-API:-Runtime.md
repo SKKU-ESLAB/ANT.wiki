@@ -10,4 +10,19 @@ var runtimeAPI = require('ant').runtime;
 
 # App Lifecycle
 
+## setCurrentApp()
+> _String_ **setCurrentApp**(Function on_initialize, Function on_start, Function on_stop);
+
+```setCurrentApp()`` registers functions in charge of application lifecycle in App Runtime.
+
+And it returns whether it succeeded in registering the app runtime.
+
+- ```on_initialize```: Called when installing an application.
+- ```on_start```: Called at application startup.
+- ```on_stop```: Called when the application program is stopped.
+
+It returns a ```result```(_String_) of “Success” if it succeeds in registering in App Runtime and “Failed” if it fails.
+
+### Example
+
 # Misc. Utility
