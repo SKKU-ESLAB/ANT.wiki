@@ -4,7 +4,7 @@
 
 You need to load camera API module before you use its API as following.
 
-```
+```javascript
 var cameraApi = require(process.env.ANT_BIN_DIR + '/api/camera-api');
 var camObj = new cameraApi.ANTRecording();
 ```
@@ -21,7 +21,7 @@ After the recording is finished, the ```callback``` function is called.
 
 ### Example
 
-```
+```javascript
 var cameraApi = require(process.env.ANT_BIN_DIR + '/api/camera-api');
 var camObj = new cameraApi.ANTRecording();
 camObj.recordingStart(0, process.env.ANT_DATA_DIR + "test.mp4”, 10, function() {
@@ -53,7 +53,7 @@ It creates a tcp server with the ```ip_addr``` and ```port``` passed as paramete
 
 ### Example
 
-```
+```javascript
 var cameraApi = require(process.env.ANT_BIN_DIR + '/api/camera-api');
 var camObj = new cameraApi.ANTRecording();
 camObj.streamingStart(0, “192.168.49.1”, 5000);
@@ -73,7 +73,7 @@ camObj.streamingStart(0, “192.168.49.1”, 5000);
 
 ### Example
 
-```
+```javascript
 var cameraApi = require(process.env.ANT_BIN_DIR + '/api/camera-api');
 var camObj = new cameraApi.ANTRecording();
 camObj.sensorOverlayStart(0, “BUTTON”);
@@ -123,7 +123,7 @@ It stores recorded data in ```file_path```.
 
 ### Example
 
-```
+```javascript
 var cameraApi = require(process.env.ANT_BIN_DIR + '/api/camera-api');
 var camObj = new cameraApi.ANTRecording();
 camObj.delayStreamingStart(0, 10);
